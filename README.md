@@ -97,6 +97,8 @@ Benchmarks for vision, audio, and multi-modal capabilities.
 - **[MathVista](https://mathvista.github.io)** : Mathematical reasoning with visual context.
 - **[RealWorldQA](https://huggingface.co/datasets/xai-org/RealWorldQA)** : Real-world image understanding questions.
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** : Structured drawing protocol, replayable whiteboard outputs and maintainer-run visual explanation comparisons; small-sample results are not independent classroom evidence.
 ## Evaluation Frameworks
 
 Open-source tools for building and running your own evaluations.
