@@ -70,6 +70,8 @@ Benchmarks evaluating autonomous agent capabilities: tool use, multi-step planni
 - **[ToolBench](https://github.com/OpenBMB/ToolBench)** : API tool usage across 16,000+ real-world APIs.
 - **[AgentBench](https://github.com/THUDM/AgentBench)** : Multi-dimensional agent benchmark across 8 environments.
 
+
+- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** : Scripted model-behavior evaluation of confirmation, restricted actions, source quotes and hints before answers; includes a mock runner and code-based judging, without claims of improved learning outcomes.
 ## Safety and Alignment
 
 Benchmarks and tools for evaluating harmful outputs, bias, and safety properties.
