@@ -69,6 +69,7 @@ Benchmarks evaluating autonomous agent capabilities: tool use, multi-step planni
 - **[Tau-bench](https://github.com/sierra-research/tau-bench)** : Real-world agent tasks across airline and retail domains.
 - **[ToolBench](https://github.com/OpenBMB/ToolBench)** : API tool usage across 16,000+ real-world APIs.
 - **[AgentBench](https://github.com/THUDM/AgentBench)** : Multi-dimensional agent benchmark across 8 environments.
+- **[TurnTune](https://turntune.kzahiri.workers.dev/false-confirmations)** : 30 scripted cases for evaluating whether voice agents confirm bookings before tool results justify confirmation.
 
 ## Safety and Alignment
 
