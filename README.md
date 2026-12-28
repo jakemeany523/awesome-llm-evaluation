@@ -126,6 +126,7 @@ Resources for building custom evaluation datasets.
 - **[LMSYS Chatbot Arena](https://chat.lmsys.org)** : Crowdsourced human preference data from 1M+ pairwise comparisons.
 - **[Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard)** : Hugging Face's aggregated benchmark results.
 - **[Artificial Analysis](https://artificialanalysis.ai)** : Model comparison across price, speed, and quality dimensions.
+- **[StayLocal](https://github.com/Mine-FNL/staylocal)** : Open-book extraction benchmark: 140 documents across seven subsets and four difficulty levels, scored on exact fields, evidence spans and abstention.
 
 ## Research Papers
 
